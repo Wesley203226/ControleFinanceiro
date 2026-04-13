@@ -1,0 +1,28 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.ControleFinanceiro" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/azul_primario</item>
+        <item name="android:windowBackground">@color/azul_escuro_fundo</item>
+        <item name="android:statusBarColor">@color/azul_escuro_fundo</item>
+        <item name="android:navigationBarColor">@color/azul_escuro_fundo</item>
+    </style>
+
+    <style name="Theme.ControleFinanceiro" parent="Base.Theme.ControleFinanceiro" />
+
+    <style name="ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/white_10</item>
+        <item name="android:height">40dp</item>
+        <item name="android:width">60dp</item>
+    </style>
+
+    <style name="CustomBottomSheetDialog" parent="Theme.Design.Light.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/CustomBottomSheetStyle</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/azul_marinho_fundo</item>
+    </style>
+
+    <style name="CustomBottomSheetStyle" parent="Widget.Design.BottomSheet.Modal">
+        <item name="android:background">@android:color/transparent</item>
+    </style>
+</resources>

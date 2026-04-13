@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Vidro escuro sofisticado com 60% de opacidade para valorizar o fundo -->
+    <solid android:color="#990A1A2F" />
+    <corners
+        android:topLeftRadius="40dp"
+        android:topRightRadius="40dp" />
+    <stroke
+        android:width="1dp"
+        android:color="#40FFFFFF" />
+</shape>

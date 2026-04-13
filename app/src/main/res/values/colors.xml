@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta Principal Premium -->
+    <color name="azul_primario">#2B7AFF</color>
+    <color name="azul_escuro_fundo">#0A1A2F</color>
+    <color name="azul_marinho_fundo">#0A0E21</color>
+
+    <!-- Cores de Legado (Necessárias para evitar erros de compilação) -->
+    <color name="cinza_label">#B0FFFFFF</color>
+    <color name="cinza_borda">#40FFFFFF</color>
+    <color name="cinza_texto_secundario">#A0FFFFFF</color>
+
+    <!-- Transparências Glass (Windows 11 Style) -->
+    <color name="white_80">#CCFFFFFF</color>
+    <color name="white_70">#B3FFFFFF</color>
+    <color name="white_60">#99FFFFFF</color>
+    <color name="white_50">#80FFFFFF</color>
+    <color name="white_30">#4DFFFFFF</color>
+    <color name="white_10">#1AFFFFFF</color>
+
+    <!-- Indicadores Financeiros -->
+    <color name="verde_receita">#00D26A</color>
+    <color name="vermelho_despesa">#FF4D4D</color>
+
+    <!-- Glass Dark Background -->
+    <color name="glass_dark">#900A1A2F</color>
+
+    <!-- Outras cores básicas -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

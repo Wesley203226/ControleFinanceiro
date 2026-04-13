@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Dark theme matches the main theme since the app is dark-only -->
+    <style name="Base.Theme.ControleFinanceiro" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/azul_primario</item>
+        <item name="android:windowBackground">@color/azul_escuro_fundo</item>
+        <item name="android:statusBarColor">@color/azul_escuro_fundo</item>
+        <item name="android:navigationBarColor">@color/azul_escuro_fundo</item>
+    </style>
+</resources>
